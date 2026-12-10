@@ -34,3 +34,5 @@ o.bind("SUPER + Q", "Close window", hl.dsp.window.close())
 o.bind("SUPER + R", "Omarchy menu", "omarchy-menu")
 
 o.bind("SUPER + SHIFT + S", "Screenshot clipboard only", "omarchy capture screenshot region copy")
+
+o.bind("SUPER + SHIFT + K", "Krillion", "omarchy launch webapp https://krillion.io/")

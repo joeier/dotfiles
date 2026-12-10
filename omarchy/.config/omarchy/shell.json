@@ -84,13 +84,14 @@
         {
           "id": "omarchy.power"
         }
-      ]
+      ],
+      "tray": []
     }
   },
   "dock": {
     "position": "bottom",
     "pinned": [
-      "org.gnome.Nautilus",
+      "folio",
       "chromium",
       "foot",
       "omacalc",
